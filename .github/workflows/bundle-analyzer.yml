@@ -34,7 +34,7 @@ jobs:
       - name: Build with analyzer
         run: |
           cd frontend
-          ANALYZE=true npm run build
+          ANALYZE=true npm run build -- --webpack
         env:
           ANALYZE: true
 
