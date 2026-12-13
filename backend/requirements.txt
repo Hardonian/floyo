@@ -16,7 +16,7 @@ pytest>=9.1.1
 pytest-asyncio>=0.21.1
 pytest-cov>=7.1.0
 pytest-mock>=3.16.0
-httpx>=0.28.1
+httpx>=0.29.0
 
 # passlib 1.7.4 is incompatible with bcrypt>=4.1 (removed __about__ attr);
 # pin bcrypt below 4.1 or password hashing raises MissingBackendError.
