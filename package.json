@@ -162,7 +162,7 @@
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.75.0",
     "depcheck": "^1.4.7",
-    "eslint-config-next": "^16.5.0",
+    "eslint-config-next": "^16.5.1",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-unused-imports": "^4.3.0",
