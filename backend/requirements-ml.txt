@@ -2,6 +2,6 @@
 # Installed by Dockerfile.backend for production; CI installs only the base
 # requirements.txt because these packages exceed the GitHub runner's disk and
 # the backend falls back gracefully when they are absent.
-tensorflow>=2.13.0  # or tensorflow-cpu for CPU-only environments
+tensorflow>=2.22.0  # or tensorflow-cpu for CPU-only environments
 transformers>=5.20.1  # For transformer models
 torch>=2.14.1  # Alternative to TensorFlow, required by transformers
