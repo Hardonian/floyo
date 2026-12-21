@@ -155,7 +155,7 @@
     "@axe-core/cli": "^4.14.1",
     "@jest/globals": "^30.5.2",
     "@lhci/cli": "^0.18.0",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@sentry/nextjs": "^11.28.0",
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
