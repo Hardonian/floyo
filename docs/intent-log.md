@@ -107,3 +107,10 @@ Commit reasoning trail for autonomous improvements.
 
 **Intent**: General update
 
+
+## 663335c0 - 2026-12-28 15:18:40 +0000
+
+**Message**: deps: bump @sentry/nextjs from 11.28.0 to 11.29.0 (#660)
+
+**Intent**: General update
+
